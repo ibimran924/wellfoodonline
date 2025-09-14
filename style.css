@@ -1,0 +1,154 @@
+.header-matter {
+    width: 1240px;
+    margin: auto;
+    display: flex;
+}
+
+.header-matter-logo {
+    width: 30%;
+}
+
+.header-matter-login {
+    width: 70%;
+    align-items: center;
+    justify-content: end;
+    display: flex;
+}
+
+
+
+.header-matter-logo img {
+    max-width: 100%;
+}
+
+.header-matter-login nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: end;
+}
+
+.header-matter-login nav ul li a {
+    text-decoration: none;
+    padding: 8px;
+    display: block;
+    font-size: 23px;
+    text-transform: uppercase;
+}
+.menu-box {
+    width: 1240px;
+    margin: auto;
+}
+
+.menu-box nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.menu-box nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px;
+    display: block;
+    color: green;
+    text-transform: uppercase;
+}
+.ABOUT-WELL-FOOD-BOX {
+    width: 1240px;
+    margin: auto;
+    display: flex;
+}
+
+.ABOUT-WELL-FOOD-BOX-PHOTO {
+    width: 46%;
+    padding: 21px;
+    justify-content: center;
+    display: flex;
+}
+
+.ABOUT-WELL-FOOD-BOX-TEXT {
+    width: 58%;
+}
+
+.ABOUT-WELL-FOOD-BOX-PHOTO img {
+    max-width: 100%;
+}
+.ABOUT-WELL-FOOD-BOX-TEXT h1 {
+    font-size: 26px;
+}
+
+.ABOUT-WELL-FOOD-BOX-TEXT h2 {
+    font-size: 23px;
+}
+
+.ABOUT-WELL-FOOD-BOX-TEXT p {
+    font-size: 25px;
+    line-height: 112%;
+}
+
+.ABOUT-WELL-FOOD-BOX-TEXT p1 {
+    font-size: 20px;
+    line-height: 150%;
+}
+.well-food-box {
+    width: 1240px;
+    margin: auto;
+    display: flex;
+}
+
+.well-food-box-text {
+    width: 54%;
+}
+
+.our-outlest {
+    width: 30%;
+}
+
+.our-products {
+    width: 29%;
+}
+
+.well-food-box-text h1 {
+    font-size: 26px;
+    justify-content: center;
+    display: flex;
+}
+
+.well-food-box-text h2 {
+    font-size: 33px;
+    justify-content: center;
+    display: flex;
+    color: lightseagreen;
+}
+
+.well-food-box-text {
+    justify-content: center;
+}
+.our-outlest h1 {
+    font-size: 17px;
+}
+
+
+
+.our-outlest h2 {
+    font-size: 16px;
+}
+
+.well-food {
+    background: darkred;
+    margin-bottom: 15px;
+}
+
+
+
+
+.ABOUT-WELL-FOOD {
+    margin-bottom: 18px;
+}
+
+.our-products h1 {
+    font-size: 18px;
+}
+
+.our-products h2 {
+    font-size: 17px;
+}
